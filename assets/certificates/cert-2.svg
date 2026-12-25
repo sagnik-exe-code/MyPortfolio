@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e1a3a"/><stop offset="1" stop-color="#161240"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3d8bff"/><stop offset="1" stop-color="#8b6bff"/></linearGradient>
+<linearGradient id="ac2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a9dff"/><stop offset="1" stop-color="#8b6bff" stop-opacity=".6"/></linearGradient></defs>
+<rect width="400" height="300" fill="url(#bg)"/>
+<g stroke="#a0b9ff" stroke-opacity=".08"><path d="M0 40H400"/><path d="M0 80H400"/><path d="M0 120H400"/><path d="M0 160H400"/><path d="M0 200H400"/><path d="M0 240H400"/><path d="M0 280H400"/></g>
+
+<rect x="30" y="30" width="340" height="240" rx="14" fill="none" stroke="url(#ac)" stroke-width="3"/>
+<rect x="30" y="30" width="340" height="240" rx="14" fill="#fff" opacity=".04"/>
+<circle cx="200" cy="108" r="30" fill="none" stroke="url(#ac)" stroke-width="4"/><path d="M188 138l-8 34 20-10 20 10-8-34" fill="url(#ac)" opacity=".8"/>
+<rect x="110" y="190" width="180" height="10" rx="4" fill="#bcd0ff" opacity=".35"/><rect x="140" y="212" width="120" height="8" rx="4" fill="#bcd0ff" opacity=".2"/>
+<text x="200" y="258" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#a3afcf">Certificate placeholder</text></svg>

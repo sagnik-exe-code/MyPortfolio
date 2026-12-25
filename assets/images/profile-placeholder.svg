@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 520" width="420" height="520">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e1a3a"/><stop offset="1" stop-color="#161240"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3d8bff"/><stop offset="1" stop-color="#8b6bff"/></linearGradient>
+<linearGradient id="ac2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a9dff"/><stop offset="1" stop-color="#8b6bff" stop-opacity=".6"/></linearGradient></defs>
+<rect width="420" height="520" fill="url(#bg)"/>
+<g stroke="#a0b9ff" stroke-opacity=".08"><path d="M0 40H420"/><path d="M0 80H420"/><path d="M0 120H420"/><path d="M0 160H420"/><path d="M0 200H420"/><path d="M0 240H420"/><path d="M0 280H420"/><path d="M0 320H420"/><path d="M0 360H420"/><path d="M0 400H420"/><path d="M0 440H420"/><path d="M0 480H420"/></g>
+
+<circle cx="210" cy="210" r="62" fill="#fff" opacity=".12"/>
+<path d="M90 470c10-90 70-140 120-140s110 50 120 140z" fill="#fff" opacity=".12"/>
+<rect x="110" y="476" width="200" height="1" fill="none"/>
+<text x="210" y="500" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#a3afcf">Replace with your photo</text></svg>

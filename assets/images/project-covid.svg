@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e1a3a"/><stop offset="1" stop-color="#161240"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3d8bff"/><stop offset="1" stop-color="#8b6bff"/></linearGradient>
+<linearGradient id="ac2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a9dff"/><stop offset="1" stop-color="#8b6bff" stop-opacity=".6"/></linearGradient></defs>
+<rect width="640" height="360" fill="url(#bg)"/>
+<g stroke="#a0b9ff" stroke-opacity=".08"><path d="M0 40H640"/><path d="M0 80H640"/><path d="M0 120H640"/><path d="M0 160H640"/><path d="M0 200H640"/><path d="M0 240H640"/><path d="M0 280H640"/><path d="M0 320H640"/></g>
+
+<path d="M30 280 C90 270 110 120 170 140 S250 260 300 200 S380 60 440 110 S540 230 610 150" fill="none" stroke="url(#ac)" stroke-width="5" stroke-linecap="round"/>
+<path d="M30 280 C90 270 110 120 170 140 S250 260 300 200 S380 60 440 110 S540 230 610 150 V330 H30Z" fill="url(#ac2)" opacity=".18"/>
+<g fill="#fff" opacity=".85"><circle cx="170" cy="140" r="6"/><circle cx="440" cy="110" r="6"/></g>
+<rect x="30" y="28" width="150" height="26" rx="8" fill="#fff" opacity=".08"/><text x="44" y="46" font-family="monospace" font-size="13" fill="#bcd0ff">SELECT ... JOIN ...</text></svg>
